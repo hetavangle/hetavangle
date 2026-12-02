@@ -28,3 +28,5 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=hetavangle&show_icons=true&locale=en" alt="hetavangle" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=hetavangle&" alt="hetavangle" /></p>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=hetavangle&theme=0)](https://git-wrapped.com/profiles/hetavangle)
